@@ -1,21 +1,52 @@
 # Game configuration
 
 # Window settings
-WINDOW_WIDTH = 800
-WINDOW_HEIGHT = 600
-FPS = 30
+WINDOW_WIDTH = 900
+WINDOW_HEIGHT = 700
+FPS = 60
 
 # Board settings
 BOARD_SIZE = 15  # 15x15 grid
-CELL_SIZE = 35
-MARGIN = 20
+CELL_SIZE = 32
+BOARD_PADDING = 25
 
 # Colors
 BLACK = (0, 0, 0)
 WHITE = (255, 255, 255)
-BROWN = (139, 69, 19)  # Wood color
-WOOD_COLOR = (222, 184, 135)
-DARK_WOOD = (160, 82, 45)
+BROWN = (139, 69, 19)
+
+# Background gradient colors
+BG_TOP = (25, 35, 55)
+BG_BOTTOM = (45, 55, 75)
+
+# Board colors
+BOARD_BG = (210, 180, 140)
+BOARD_BORDER_OUTER = (101, 67, 33)
+BOARD_BORDER_INNER = (139, 90, 43)
+BOARD_LINE_COLOR = (60, 40, 20)
+STAR_POINT_COLOR = (40, 25, 10)
+
+# Piece colors
+PIECE_BLACK = (20, 20, 20)
+PIECE_BLACK_HIGHLIGHT = (60, 60, 70)
+PIECE_WHITE = (230, 230, 230)
+PIECE_WHITE_SHADOW = (180, 180, 180)
+LAST_MOVE_MARKER = (220, 50, 50)
+
+# Panel colors
+PANEL_BG = (50, 60, 80)
+PANEL_BORDER = (80, 95, 120)
+PANEL_TEXT = (220, 220, 220)
+PANEL_HIGHLIGHT = (100, 150, 200)
+
+# Button colors
+BUTTON_BG = (70, 90, 120)
+BUTTON_HOVER = (90, 130, 180)
+BUTTON_PRESS = (50, 70, 100)
+BUTTON_BORDER = (100, 120, 150)
+BUTTON_TEXT = (240, 240, 240)
+
+# Other colors
 GRAY = (128, 128, 128)
 LIGHT_GRAY = (211, 211, 211)
 RED = (255, 0, 0)
@@ -25,23 +56,30 @@ TRANSPARENT_BLACK = (0, 0, 0, 100)
 TRANSPARENT_WHITE = (255, 255, 255, 100)
 
 # Player colors
-PLAYER_BLACK = BLACK
-PLAYER_WHITE = WHITE
+PLAYER_BLACK = PIECE_BLACK
+PLAYER_WHITE = PIECE_WHITE
 
 # Font settings
 FONT_NAME = None  # Use default font
-FONT_SIZE = 24
-SMALL_FONT_SIZE = 18
+FONT_SIZE = 26
+SMALL_FONT_SIZE = 20
+TITLE_FONT_SIZE = 32
 
 # Button settings
-BUTTON_WIDTH = 120
-BUTTON_HEIGHT = 40
-BUTTON_RADIUS = 5
+BUTTON_WIDTH = 160
+BUTTON_HEIGHT = 45
+BUTTON_RADIUS = 8
+BUTTON_SHADOW_OFFSET = 3
+
+# Panel settings
+PANEL_WIDTH = 220
+PANEL_PADDING = 20
+PANEL_RADIUS = 12
 
 # Game settings
 WIN_COUNT = 5  # Need 5 in a row to win
 TIME_LIMIT = 300  # 5 minutes in seconds
 
 # AI settings
-AI_DELAY = 500  # AI move delay in milliseconds
+AI_DELAY = 600  # AI move delay in milliseconds
 AI_DEPTH = 2  # AI search depth

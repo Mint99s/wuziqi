@@ -138,6 +138,8 @@ class Game:
                 print("White time out! Black wins!")
 
     def _render(self):
+        self.ui.draw_background()
+        self.ui.draw_panel()
         self.ui.draw_board()
         self.ui.draw_pieces(self.board, self.board.get_last_move())
         self.ui.draw_buttons()
