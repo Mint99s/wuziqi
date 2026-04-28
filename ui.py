@@ -68,7 +68,9 @@ class GameUI:
         buttons = []
 
         button_x = self.panel_x + PANEL_PADDING
-        button_start_y = self.panel_y + PANEL_PADDING + 100
+        
+        info_section_height = 160
+        button_start_y = self.panel_y + PANEL_PADDING + 100 + info_section_height
 
         buttons.append(Button(
             x=button_x,
@@ -204,7 +206,7 @@ class GameUI:
             button.draw(self.screen)
 
     def draw_info(self, current_player, black_time, white_time, game_over, winner):
-        info_start_y = self.panel_y + PANEL_PADDING + 180
+        info_start_y = self.panel_y + PANEL_PADDING + 100
         info_x = self.panel_x + PANEL_PADDING
 
         turn_label = self.small_font.render("Current Turn:", True, PANEL_TEXT)
